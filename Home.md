@@ -8,9 +8,9 @@ This study discusses the return predictability of the Taiwan stock market. This 
 
 ## Introduction
 ### Taiwan stock market is predictable
-* The proportion of outstanding shares in the market held by juristic persons, is far lower than the proportion of stock owned by natural persons (who likely behave more irrationally)
+* The proportion of outstanding shares in the market held by juristic persons, is far lower than the proportion of stock owned by natural persons (who likely behave more irrationally).
 * The government often intervenes with trading via policies including stock amplitude limitation and setting a ceiling or a floor for the market index.
 * Small-­scale stock market is easily controlled by the authority through the national security fund.
 
-# Methodology
+## Methodology
 
