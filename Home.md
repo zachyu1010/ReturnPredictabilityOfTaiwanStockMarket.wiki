@@ -92,7 +92,7 @@ For analysing the relative significance of expectations for future dividends and
 
 And it's related linear restriction
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two_variable_linear_restriction_wald_test.png" alt="alt text" height=45 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_three_variable_linear_restriction_wald_test.png" alt="alt text" height=45 hspace=100>
 
 
 
