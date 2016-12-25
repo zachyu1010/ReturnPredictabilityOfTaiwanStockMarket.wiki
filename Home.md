@@ -1,10 +1,8 @@
 #Empirical Test on Return Predictability of The Taiwan Stock Market
 
-## Abstruct
-* Continuously Compounded Return, Fama and French (1988)
-* The Dividend-­Ratio Model, Campbell and Shiller (1989)
+## Abstract
 
-This study discusses the return predictability of the Taiwan stock market. This article uses the regression of continuously compounded return on the dividend-­price ratio featured in Fama and French (1988), to show the relation between the predictable component of the stock return and dividend-­price ratio in different time horizons. The dividend-­ratio model in Campbell and Shiller (1989) is also adopted to support the relation.
+This study discusses the return predictability of the Taiwan stock market. This article uses the regression of continuously compounded return on the dividend-­price ratio featured in Fama and French (1988), to show the relation between the predictable component of the stock return and dividend-­price ratio in different time horizons. The dividend-­ratio model in Campbell and Shiller (1989) is also adopted to support the relation. With vector auto-­regression, the dividend-­ratio model is used to further decide the statistical significance of expectations in relation to future dividends and discount rates for log dividend price ratio
 
 ## Introduction
 ### Taiwan stock market is predictable
@@ -134,7 +132,17 @@ Real and theoretical dividend-price ratio move almost the same direction with 60
 * Wald test = 0.00/0.00 <br/>
 Theoretical dividend-price ratio does Granger cause actial dividend-price ratio.
 
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/5_dividend-price-ratio_model_with_VAR.png" alt="alt text" height=900 hspace=50>
 
+The following experiment uses this metric for assessing the validity of the Taiwan stock market. If predictability of real stock returns were completely attributed to a time-­varying expectation of future returns, the excess stock returns were unpredictable, and dividend-price ratio corrected by the effect of dividend forecast should equal to time-­varying expectation of future returns, with a correlation of unity and the same standard deviation.
 
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/5_short-term_interest_rate.png" alt="alt text" height=300 hspace=50>
+
+It implies that the expected short-­term interest rate is not sufficient for interpreting movements in the dividend-­price ratio (corrected for the effect of future dividend forecasts), so Taiwan stock market is predictable. With regards to the negative aspects in relation to rationally expected dividend growth rate from VAR, the correlation with log dividend-­price ratio is significantly high and the variance is two-­thirds of standard deviation for the dividend-­price ratio.
+
+## Conclusion
+* The return predictability of the stock market increases with horizons. 
+* Evidence shows that the log dividend-­price ratio moves in relation with expected future dividend growth, which reveals a movement in opposite directions.
+* The short-­term discount rate (measured via constant excess return over debt) were unhelpful in explaining stock-­price movements
 
 
