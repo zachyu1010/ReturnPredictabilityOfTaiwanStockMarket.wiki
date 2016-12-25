@@ -13,4 +13,18 @@ This study discusses the return predictability of the Taiwan stock market. This 
 * Small-­scale stock market is easily controlled by the authority through the national security fund.
 
 ## Methodology
+### Continuously Compounded Return Regression
+Continuously compounded returns regresses on the dividend-­price ratio is represented as:
+
+![](https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/continuously_compounded_return.png)
+
+b(t, k) is supposed to aggregate the different coefficients derived from regressions of one-­period return on the divided-­price ratio in different periods from time t + 1 to t + k:
+
+![](https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/estimates_accumulatiing.png)
+
+R-square increases with time horizon in the following approximately form:
+
+![](https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/R_square.png)
+
+### Dividend-­Price Ratio Model
 
