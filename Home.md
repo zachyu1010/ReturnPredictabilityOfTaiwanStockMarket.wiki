@@ -66,6 +66,24 @@ If the market is efficient, the equation tells the aggregate of the future one-Â
 
 ### Vector Autoregressions and Restrictions
 
-Since above equation represents a linear equation based in the future, VAR can be used to forecast the values of expected returns and dividend growth rates in future equilibrium.
+Since above equation represents a linear equation based in the future, VAR can be used to forecast the values of expected returns and dividend growth rates in future equilibrium. A VAR lag length of one for two-variable version is taken to have
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_for_expectation.png" alt="alt text" height=70 hspace=100>
+
+Then, dividend-price ratio and dividend-adjusted return can be represented by
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_for_expectation.png" alt="alt text" height=70 hspace=100>
+
+Combining with the above linear equation, the equality of real dividend-price ratio and theoretical dividend-price ratio should hold
+
+Removing the summation by resolve to infinity
+
+Furthermore, increased usual statistical test on the model can be expressed as the linear restriction, Wald test, which is shown as
+
+For analyzing the relative significance of expectations for future dividends and discount rates in the log dividend-Â­price ratio the two-version VAR can be expanded to three-version VAR. The following lists related dividend-price ratio with three-version VAR.
+
+It's related linear restriction
+
+
 
 
