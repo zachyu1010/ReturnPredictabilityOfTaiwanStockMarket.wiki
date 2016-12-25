@@ -78,7 +78,7 @@ Combining with the above linear equation, the equality of real dividend-price ra
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two-version_VAR_real_theoretical_equation.png" alt="alt text" height=70 hspace=100>
 
-Removing the summation by resolving to infinity
+Removing the summation by resolving to infinity:
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two-version_VAR_sol_inf.png" alt="alt text" height=70 hspace=100>
 
