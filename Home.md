@@ -90,9 +90,14 @@ For analysing the relative significance of expectations for future dividends and
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_three-version_VAR.png" alt="alt text" height=70 hspace=100>
 
-And it's related linear restriction
+And it's related linear restriction.
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_three_variable_linear_restriction_wald_test.png" alt="alt text" height=45 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_three_version_var_linear_restriction_wald_test.png" alt="alt text" height=45 hspace=100>
 
+## Data
+### Two reasons of testing the characteristics of stationarity of various series.
+1. stationarity of stochastic processes underlies standard theory of inference in regressions.
+2. When the dividend-price ratio model with VAR was used to describe the characteristics of the movement of the dividend-­price ratio, the results significantly relied on the stationarity assumption
 
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/4_stationary_test.png" alt="alt text" height=70 hspace=100>
 
