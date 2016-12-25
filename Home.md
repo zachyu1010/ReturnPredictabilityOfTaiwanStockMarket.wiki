@@ -42,4 +42,22 @@ Where, realized gross return on the portfolio can be deduced by log as:
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_log_arrange_gross_return.png" alt="alt text" height=150 hspace=100>
 
+This study takes a first order Tayler series expansion centered on the geometric mean of prices and dividends. The equation becomes:
 
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_approximate_gross_return.png" alt="alt text" height=35 hspace=100>
+
+It is not hard to find that it is a forward difference equation in dividend-price ratio.
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_the_dividend_model.png" alt="alt text" height=35 hspace=100>
+
+So it can be resolved using forward recursion substitution in the usual way.
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_to_t.png" alt="alt text" height=70 hspace=100>
+
+Likewise, recursion substitution can be resolved with a transversality condition, where the identity is transformed to:
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_to_infinity.png" alt="alt text" height=70 hspace=100>
+
+By taking the expectations of the both sides of the equation, the equation comes to:
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_for_expectation.png" alt="alt text" height=70 hspace=100>
