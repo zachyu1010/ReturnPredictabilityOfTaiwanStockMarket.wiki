@@ -32,5 +32,5 @@ From above equations, the estimates b, are supposed to be larger in regression o
 
 This model is derived from the gross return on the portfolio, which is written as:
 
-After rearranging in terms of the key element, dividend-­‐‑price ratio, the equation can be reformed to give:
+After rearranging in terms of the key element, dividend-­price ratio, the equation can be reformed to give:
 
