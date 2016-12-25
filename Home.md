@@ -94,17 +94,23 @@ And it's related linear restriction.
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_three_version_var_linear_restriction_wald_test.png" alt="alt text" height=45 hspace=100>
 
+The dividend-price ratio model can be decomposed into three different regressions on dividend-­price ratio variable in time t, which are respectively: the present value of future returns, the present value of future dividend growth rates and future dividend-­ratio discounted at the rate.These regressions help to see forecast power in the dividend-­price ratio for the three regressands in different time horizons.
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_decomposition_of_dividend_price_ratio_model.png" alt="alt text" height=45 hspace=100>
+
+
 ## Data
 ### Two reasons of testing the characteristics of stationarity of various series.
 1. stationarity of stochastic processes underlies standard theory of inference in regressions.
 2. When the dividend-price ratio model with VAR was used to describe the characteristics of the movement of the dividend-­price ratio, the results significantly relied on the stationarity assumption
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/4_stationary_test.png" alt="alt text" height=600 hspace=50>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/4_stationary_test.png" alt="alt text" height=550 hspace=50>
 
 ## Empirical Results
 
 In the experiment continuously compounded return regression on dividend-­price ratio, the evidence provides sufficient argumentation that the long horizon returns in the Taiwan stock market are more predictable via dividend-­price ratio, which shows the same result as Fama and French's study.
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/5_continuously_compounded_return.png" alt="alt text" height=200 hspace=50>
+
 
 
