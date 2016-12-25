@@ -99,5 +99,12 @@ And it's related linear restriction.
 1. stationarity of stochastic processes underlies standard theory of inference in regressions.
 2. When the dividend-price ratio model with VAR was used to describe the characteristics of the movement of the dividend-­price ratio, the results significantly relied on the stationarity assumption
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/4_stationary_test.png" alt="alt text" height=70 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/4_stationary_test.png" alt="alt text" height=600 hspace=50>
+
+## Empirical Results
+
+In the experiment continuously compounded return regression on dividend-­price ratio, the evidence provides sufficient argumentation that the long horizon returns in the Taiwan stock market are more predictable via dividend-­price ratio, which shows the same result as Fama and French's study.
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/5_continuously_compounded_return.png" alt="alt text" height=200 hspace=50>
+
 
