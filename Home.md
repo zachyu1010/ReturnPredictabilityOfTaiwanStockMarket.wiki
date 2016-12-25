@@ -26,5 +26,11 @@ R-square increases with time horizon in the following approximately form:
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/R_square.png" alt="alt text" height=60 hspace=100>
 
+From above equations, the estimates b, are supposed to be larger in regression of continuously compounded returns for long horizons than for short horizons. This demonstrates the predictable component return comes to be more important for long return horizons. Similarly, the forecast power, 𝑅2, is anticipated in the same story growing with the time horizon.
+
 ### Dividend-­Price Ratio Model
+
+This model is derived from the gross return on the portfolio, which is written as:
+
+After rearranging in terms of the key element, dividend-­‐‑price ratio, the equation can be reformed to give:
 
