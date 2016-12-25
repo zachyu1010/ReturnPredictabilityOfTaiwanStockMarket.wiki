@@ -61,3 +61,11 @@ Likewise, recursion substitution can be resolved with a transversality condition
 By taking the expectations of the both sides of the equation, the equation comes to:
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_for_expectation.png" alt="alt text" height=70 hspace=100>
+
+If the market is efficient, the equation tells the aggregate of the future one-­period expected dividend growth rates and the future one-period expected discount rates is an optimally predicted value from the dividend-ratio model and should be equal to real dividend yield.
+
+### Vector Autoregressions and Restrictions
+
+Since above equation represents a linear equation based in the future, VAR can be used to forecast the values of expected returns and dividend growth rates in future equilibrium.
+
+
