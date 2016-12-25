@@ -16,7 +16,7 @@ This study discusses the return predictability of the Taiwan stock market. This 
 ### Continuously Compounded Return Regression
 Continuously compounded returns regresses on the dividend-­price ratio is represented as:
 
-![](https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/continuously_compounded_return.png)
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/continuously_compounded_return.png" alt="alt text" height=60 hspace=100>
 
 b(t, k) is supposed to aggregate the different coefficients derived from regressions of one-­period return on the divided-­price ratio in different periods from time t + 1 to t + k:
 
