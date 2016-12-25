@@ -68,22 +68,31 @@ If the market is efficient, the equation tells the aggregate of the future one-�
 
 Since above equation represents a linear equation based in the future, VAR can be used to forecast the values of expected returns and dividend growth rates in future equilibrium. A VAR lag length of one for two-variable version is taken to have
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_for_expectation.png" alt="alt text" height=70 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two-version_VAR.png" alt="alt text" height=100 hspace=100>
 
 Then, dividend-price ratio and dividend-adjusted return can be represented by
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_forward_recursion_for_expectation.png" alt="alt text" height=70 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two-version_VAR_component.png" alt="alt text" height=70 hspace=100>
 
 Combining with the above linear equation, the equality of real dividend-price ratio and theoretical dividend-price ratio should hold
 
-Removing the summation by resolve to infinity
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two-version_VAR_real_theoretical_equation.png" alt="alt text" height=70 hspace=100>
+
+Removing the summation by resolving to infinity
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two-version_VAR_sol_inf.png" alt="alt text" height=70 hspace=100>
 
 Furthermore, increased usual statistical test on the model can be expressed as the linear restriction, Wald test, which is shown as
 
-For analyzing the relative significance of expectations for future dividends and discount rates in the log dividend-­price ratio the two-version VAR can be expanded to three-version VAR. The following lists related dividend-price ratio with three-version VAR.
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two_variable_linear_restriction_wald_test.png" alt="alt text" height=45 hspace=100>
 
-It's related linear restriction
+For analysing the relative significance of expectations for future dividends and discount rates in the log dividend-­price ratio the two-version VAR can be expanded to three-version VAR. The following lists related dividend-price ratio with three-version VAR.
 
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_three-version_VAR.png" alt="alt text" height=70 hspace=100>
+
+And it's related linear restriction
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_two_variable_linear_restriction_wald_test.png" alt="alt text" height=45 hspace=100>
 
 
 
