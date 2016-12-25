@@ -24,7 +24,7 @@ b(t, k) is supposed to aggregate the different coefficients derived from regress
 
 R-square increases with time horizon in the following approximately form:
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/R_square.png" alt="alt text" height=60 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/R_square.png" alt="alt text" height=50 hspace=100>
 
 From above equations, the estimates b, are supposed to be larger in regression of continuously compounded returns for long horizons than for short horizons. This demonstrates the predictable component return comes to be more important for long return horizons. Similarly, the forecast power, 𝑅2, is anticipated in the same story growing with the time horizon.
 
@@ -32,14 +32,14 @@ From above equations, the estimates b, are supposed to be larger in regression o
 
 This model is derived from the gross return on the portfolio, which is written as:
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_gross_return_on_portfolio.png" alt="alt text" height=60 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_gross_return_on_portfolio.png" alt="alt text" height=50 hspace=100>
 
 After rearranging in terms of the key element, dividend-­price ratio, the equation can be reformed to give:
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_arrange_gross_return.png" alt="alt text" height=60 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_arrange_gross_return.png" alt="alt text" height=50 hspace=100>
 
 Where, realized gross return on the portfolio can be deduced by log as:
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_log_arrange_gross_return.png" alt="alt text" height=60 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/2_log_arrange_gross_return.png" alt="alt text" height=150 hspace=100>
 
 
