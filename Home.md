@@ -96,7 +96,7 @@ And it's related linear restriction.
 
 The dividend-price ratio model can be decomposed into three different regressions on dividend-­price ratio variable in time t, which are respectively: the present value of future returns, the present value of future dividend growth rates and future dividend-­ratio discounted at the rate.These regressions help to see forecast power in the dividend-­price ratio for the three regressands in different time horizons.
 
-<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_decomposition_of_dividend_price_ratio_model.png" alt="alt text" height=45 hspace=100>
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/3_decomposition_of_dividend_price_ratio_model.png" alt="alt text" height=200 hspace=100>
 
 
 ## Data
@@ -111,6 +111,30 @@ The dividend-price ratio model can be decomposed into three different regression
 In the experiment continuously compounded return regression on dividend-­price ratio, the evidence provides sufficient argumentation that the long horizon returns in the Taiwan stock market are more predictable via dividend-­price ratio, which shows the same result as Fama and French's study.
 
 <img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/5_continuously_compounded_return.png" alt="alt text" height=200 hspace=50>
+
+The following results found from the Taiwan market in the regressions are related to the findings of Fama and French. It is also evident that the log dividend yields tend to move with future dividend growth from ex post data, in both the direct and VAR methods, which can be reflected by two over three of the dividend-­price ratio in opposite direction.
+
+<img src="https://github.com/zachyu1010/ReturnPredictabilityOfTaiwanStockMarket/blob/master/Images/5_long-run_regression_coefficients.png" alt="alt text" height=350 hspace=50>
+
+From table 4, if the expected return of these two models are true, the theoretical dividend-­price ratio would place a unit weight on the actual dividend-­price ratio, and a zero weight on adjusted discount rate. 
+
+When k = 1, numbers show that the market seems efficient and can be barely predicted in short horizon
+* estimate = 0.970/0.969 <br/>
+Theoretical dividend-price ratio places an approximately unit weight on the actual dividend-price ratio with strong significance
+* deviation ratio = 1.05/1.049, correlation = 0.924/0.924 <br/>
+Real and theoretical dividend-price ratio move almost the same direction with the same variation.
+* Wald test = 0.36/0.35 <br/>
+Theoretical dividend-price ratio doesn't Granger cause actial dividend-price ratio.
+
+When k = ∞, numbers reveal that the predictablity is more stronger.
+* estimate = 0.723/0.716 <br/>
+Theoretical dividend-price ratio places about 0.7 weight on the actual dividend-price ratio with strong significance
+* deviation ratio = 0.723/0.716, correlation = 0.9997/0.9997 <br/>
+Real and theoretical dividend-price ratio move almost the same direction with 60% variablity.
+* Wald test = 0.00/0.00 <br/>
+Theoretical dividend-price ratio does Granger cause actial dividend-price ratio.
+
+
 
 
 
